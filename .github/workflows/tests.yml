@@ -7,6 +7,8 @@ name: tests
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch: {}
 
 permissions:
@@ -18,7 +20,7 @@ concurrency:
 
 jobs:
   pytest:
-    name: "70/70 + офлайн-цикл (клетка D)"
+    name: "71/71 + офлайн-цикл (клетка D)"
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
