@@ -95,7 +95,9 @@ echo '{"claim_id":"X","statement":"...","kind":"observation","scope":"s","status
 python lex_naturae.py example_collection.json
 
 # Tests
-python -m pytest test_lex_naturae.py -q    # 70/70
+<!--ФОРЖ:ТЕСТЫ:НАЧАЛО-->
+python -m pytest test_lex_naturae.py -q    # 71/71
+<!--ФОРЖ:ТЕСТЫ:КОНЕЦ-->
 ```
 
 ## Версии
